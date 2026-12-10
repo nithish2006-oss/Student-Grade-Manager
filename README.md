@@ -129,7 +129,7 @@ Through this project, I gained practical experience in:
 Java Developer | Python Developer | Data Analyst
 
 - GitHub: https://github.com/nithish2006-oss
-- Portfolio: https://nithish2006-oss.github.io/Nithish-Portfolio/
+- Portfolio:  https://nithish2006-oss.github.io/Nithish-Portfolio-/
 
 ---
 
