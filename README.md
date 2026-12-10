@@ -1,38 +1,136 @@
-# Student Grade Manager
+# 🎓 Student Grade Manager
 
-A Java console application that stores student details in MySQL using JDBC and calculates averages and letter grades.
+A Java-based console application that helps manage student records and academic marks using **MySQL and JDBC**. This project demonstrates database connectivity, CRUD operations, and Java application development using Maven.
 
-## Features
-- Add students with name, email and three subject marks
-- List students with average and grade
-- Delete a student by ID
-- Prepared statements, input validation (name, email, marks) and duplicate-email handling
+## 📌 Project Overview
 
-## Requirements
-- JDK 17+
-- Maven
-- MySQL 8+
+Student Grade Manager is a simple and user-friendly console application designed to manage student information and their academic marks.
 
-## Project structure
-```
-student-grade-manager/
+It allows users to add new student records, view all registered students, and delete student records through an interactive menu.
+
+## ✨ Features
+
+- ➕ Add new student records
+- 📋 View all registered students
+- 🗑️ Delete student records using Student ID
+- 🗄️ Store student information in MySQL database
+- 🔗 Connect Java with MySQL using JDBC
+- ⚡ Maven-based project management
+- ✅ Input validation and database operations
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Java | Application development |
+| MySQL | Database management |
+| JDBC | Database connectivity |
+| Maven | Dependency management |
+| SQL | Database operations |
+| Git & GitHub | Version control |
+
+## 📂 Project Structure
+
+```text
+Student-Grade-Manager/
+│
+├── src/
+│   └── main/
+│       └── java/
+│           └── com/
+│               └── nithish/
+│                   └── StudentGradeManager.java
+│
 ├── pom.xml
 ├── schema.sql
-└── src/main/java/com/nithish/StudentGradeManager.java
+├── README.md
+└── .gitignore
 ```
 
-## Run
-1. Execute `schema.sql` in MySQL (`mysql -u root -p < schema.sql`).
-2. Set database environment variables if needed:
-   - `DB_URL=jdbc:mysql://localhost:3306/student_manager`
-   - `DB_USER=root`
-   - `DB_PASSWORD=your_password`
-3. From this folder run:
-   ```
-   mvn compile exec:java
-   ```
+## ⚙️ Prerequisites
 
-## Grade scale
-A+ >= 90, A >= 80, B >= 70, C >= 60, D >= 50, otherwise F.
+Before running this project, install:
 
-This is a portfolio project; test with sample records before using real student data.
+- Java JDK 17 or higher
+- Apache Maven
+- MySQL Server 8.0 or higher
+- Git
+
+## 🚀 Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/nithish2006-oss/Student-Grade-Manager.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd Student-Grade-Manager
+```
+
+### 3. Configure MySQL
+
+- Start your MySQL server.
+- Create the database and table using the provided `schema.sql` file.
+- Update the database connection URL, username, and password in the Java source code to match your MySQL configuration.
+
+**Important:** Never upload your actual database password to GitHub.
+
+### 4. Build the project
+
+```bash
+mvn clean compile
+```
+
+### 5. Run the application
+
+```bash
+mvn exec:java
+```
+
+## 💻 Application Menu
+
+```text
+=== STUDENT GRADE MANAGER ===
+
+1. Add student
+2. View all students
+3. Delete student
+0. Exit
+
+Choose:
+```
+
+## 🎯 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Java programming and object-oriented concepts
+- MySQL database design
+- JDBC connectivity
+- CRUD operations
+- Maven project management
+- Git and GitHub version control
+
+## 🔮 Future Enhancements
+
+- Update student information
+- Calculate total marks and average
+- Generate student grade reports
+- Add a graphical user interface
+- Implement Spring Boot REST APIs
+
+## 👨‍💻 Developer
+
+**Nithish K.S**
+
+Java Developer | Python Developer | Data Analyst
+
+- GitHub: https://github.com/nithish2006-oss
+- Portfolio: https://nithish2006-oss.github.io/Nithish-Portfolio/
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository!
