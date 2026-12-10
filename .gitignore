@@ -3,4 +3,7 @@ target/
 .idea/
 *.iml
 .vscode/
+<<<<<<< HEAD
 .env
+=======
+>>>>>>> 68ef0a32038b0ffde7bab3d31c10a12ec1697dae
